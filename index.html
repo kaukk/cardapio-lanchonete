@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio da Lanchonete</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="img/Click.png" alt="Logo da Lanchonete" class="logo">
+        <h1>Nosso Cardápio</h1>
+        <p>Os melhores lanches da cidade!</p>
+    </header>
+
+    <main>
+        <div class="filtros">
+            <button class="filtro-btn ativo" data-categoria="todos">Todos</button>
+            <button class="filtro-btn" data-categoria="hamburgueres">Hambúrgueres</button>
+            <button class="filtro-btn" data-categoria="porcoes">Porções</button>
+            <button class="filtro-btn" data-categoria="pasteis">Pastéis</button>
+            <button class="filtro-btn" data-categoria="bebidas">Bebidas</button>
+            <button class="filtro-btn" data-categoria="sobremesas">Sobremesas</button>
+        </div>
+
+        <section id="cardapio">
+            <div class="item-cardapio" data-categoria="hamburgueres">
+                <img src="img/X-Burger Clássico.jpg" alt="X-Burger Clássico">
+                <h3>X-Burger Clássico</h3>
+                <p>Pão brioche, hambúrguer de 150g, queijo mussarela, alface e tomate fresco.</p>
+                <span class="preco">R$ 25,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="hamburgueres">
+                <img src="img/Supremo Bacon.jpg" alt="Supremo Bacon">
+                <h3>Supremo Bacon</h3>
+                <p>Pão brioche, hambúrguer de 180g, queijo cheddar, fatias de bacon crocante e molho barbecue.</p>
+                <span class="preco">R$ 32,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="hamburgueres">
+                <img src="img/Duplo Cheddar.jpg" alt="Duplo Cheddar">
+                <h3>Duplo Cheddar</h3>
+                <p>Pão australiano, dois hambúrgueres de 150g, dobro de queijo cheddar, cebola caramelizada.</p>
+                <span class="preco">R$ 38,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="hamburgueres">
+                <img src="img/Chicken Crispy.jpg" alt="Chicken Crispy">
+                <h3>Chicken Crispy</h3>
+                <p>Pão brioche, filé de frango empanado e crocante, alface americana, tomate e maionese da casa.</p>
+                <span class="preco">R$ 28,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="hamburgueres">
+                <img src="img/Burger Vegetariano.jpg" alt="Burger Vegetariano">
+                <h3>Burger Vegetariano</h3>
+                <p>Pão integral, hambúrguer de grão de bico, queijo branco, rúcula e tomate seco.</p>
+                <span class="preco">R$ 29,00</span>
+            </div>
+
+            <div class="item-cardapio" data-categoria="porcoes">
+                <img src="img/Batata Frita com Cheddar e Bacon.jpg" alt="Batata Frita com Cheddar e Bacon">
+                <h3>Batata Frita com Cheddar e Bacon</h3>
+                <p>Porção generosa de batatas fritas cobertas com queijo cheddar cremoso e bacon em cubos.</p>
+                <span class="preco">R$ 35,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="porcoes">
+                <img src="img/Calabresa Acebolada.jpg" alt="Calabresa Acebolada">
+                <h3>Calabresa Acebolada</h3>
+                <p>Linguiça calabresa fatiada e salteada com anéis de cebola. Acompanha pão.</p>
+                <span class="preco">R$ 32,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="porcoes">
+                <img src="img/Frango a Passarinho.jpg" alt="Frango a Passarinho">
+                <h3>Frango a Passarinho</h3>
+                <p>Pedaços de frango fritos com alho e salsinha. Crocante por fora, suculento por dentro.</p>
+                <span class="preco">R$ 40,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="porcoes">
+                <img src="img/Anéis de Cebola.jpg" alt="Anéis de Cebola">
+                <h3>Anéis de Cebola</h3>
+                <p>Anéis de cebola empanados e fritos. Acompanha molho da casa.</p>
+                <span class="preco">R$ 28,00</span>
+            </div>
+
+            <div class="item-cardapio" data-categoria="pasteis">
+                <img src="img/Pastel de Carne.jpg" alt="Pastel de Carne">
+                <h3>Pastel de Carne</h3>
+                <p>Massa crocante recheada com carne moída temperada e azeitonas.</p>
+                <span class="preco">R$ 9,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="pasteis">
+                <img src="img/Pastel de Queijo.jpg" alt="Pastel de Queijo">
+                <h3>Pastel de Queijo</h3>
+                <p>O clássico! Massa crocante recheada com queijo mussarela derretido.</p>
+                <span class="preco">R$ 9,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="pasteis">
+                <img src="img/Pastel de Pizza.jpg" alt="Pastel de Pizza">
+                <h3>Pastel de Pizza</h3>
+                <p>Recheio de queijo, presunto, tomate e orégano.</p>
+                <span class="preco">R$ 10,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="pasteis">
+                <img src="img/Pastel Doce de Nutella.jpg" alt="Pastel Doce de Nutella">
+                <h3>Pastel Doce de Nutella</h3>
+                <p>Massa crocante com recheio cremoso de Nutella e morangos.</p>
+                <span class="preco">R$ 12,00</span>
+            </div>
+
+            <div class="item-cardapio" data-categoria="bebidas">
+                <img src="img/Refrigerante Lata 350ml.jpg" alt="Refrigerante Lata">
+                <h3>Refrigerante Lata 350ml</h3>
+                <p>Coca-Cola, Guaraná Antarctica, Fanta Laranja, Sprite.</p>
+                <span class="preco">R$ 6,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="bebidas">
+                <img src="img/suco natural.jpg" alt="Suco Natural 500ml">
+                <h3>Suco Natural 500ml</h3>
+                <p>Laranja, Abacaxi com Hortelã, Morango, Maracujá.</p>
+                <span class="preco">R$ 10,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="bebidas">
+                <img src="img/Água Mineral Crystal 500ml.jpg" alt="Água Mineral">
+                <h3>Água Mineral</h3>
+                <p>Com ou sem gás.</p>
+                <span class="preco">R$ 4,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="bebidas">
+                <img src="img/cerveja.jpg" alt="Cerveja Long Neck">
+                <h3>Cerveja Long Neck</h3>
+                <p>Heineken, Budweiser, Stella Artois.</p>
+                <span class="preco">R$ 12,00</span>
+            </div>
+
+            <div class="item-cardapio" data-categoria="sobremesas">
+                <img src="img/Açaí na Tigela Cremoso e Energético.jpg"Açaí na Tigela">
+                <h3>Açaí na Tigela 500ml</h3>
+                <p>Açaí batido com banana. Acompanha granola, leite em pó e leite condensado.</p>
+                <span class="preco">R$ 22,00</span>
+            </div>
+            <div class="item-cardapio" data-categoria="sobremesas">
+                <img src="img/milk shake.jpg" alt="Milk-shake">
+                <h3>Milk-shake 400ml</h3>
+                <p>Sabores: Chocolate, Morango, Ovomaltine.</p>
+                <span class="preco">R$ 18,00</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Lanchonete Click Lanches. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
